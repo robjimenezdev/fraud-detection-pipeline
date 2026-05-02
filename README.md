@@ -32,6 +32,11 @@ Raw Data (CSV)
      ▼
   CloudWatch · Logs y alertas del pipeline
 ```
+## Dashboard
+
+![Overview](docs/screenshots/dashboard_overview.png)
+![Charts](docs/screenshots/dashboard_charts.png)
+
 
 ## Stack tecnológico
 

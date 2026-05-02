@@ -11,3 +11,4 @@ dist/
 *.csv
 !data/sample_data.csv
 .DS_Store
+.python-version
